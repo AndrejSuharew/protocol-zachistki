@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b5gh7e7025pej"
+path="res://.godot/imported/smg_05_reload_ammo_left.mp3-9ed53273a5980ef0946312abca0c59de.mp3str"
+
+[deps]
+
+source_file="res://Assets/Low Poly FPS Pack/Components/Audio/Gun_Reloads/SMG_05_Reloads/smg_05_reload_ammo_left.mp3"
+dest_files=["res://.godot/imported/smg_05_reload_ammo_left.mp3-9ed53273a5980ef0946312abca0c59de.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://cr5ntofh040f"]
+
+[ext_resource type="Script" uid="uid://bautxfgtn8wy3" path="res://src/enemies/guard_enemy.gd" id="1_jtpts"]
+[ext_resource type="Script" uid="uid://e0c2dstmg8ey" path="res://src/enemies/loot_zone.gd" id="2_cp2cw"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4kxuq"]
+height = 1.8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jtpts"]
+albedo_color = Color(0.2935894, 0.27978975, 4.813075e-08, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_fip31"]
+material = SubResource("StandardMaterial3D_jtpts")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fip31"]
+shading_mode = 0
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_fip31"]
+material = SubResource("StandardMaterial3D_fip31")
+top_radius = 0.2
+bottom_radius = 0.2
+height = 1.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4kxuq"]
+radius = 1.2
+
+[node name="GuardEnemy" type="CharacterBody3D" unique_id=423731372 node_paths=PackedStringArray("nav_agent", "visuals", "eye_glow", "vision_ray", "aim_laser", "aim_flashlight", "body_collider", "loot_zone") groups=["enemies"]]
+collision_layer = 8
+collision_mask = 15
+script = ExtResource("1_jtpts")
+nav_agent = NodePath("NavigationAgent3D")
+visuals = NodePath("Visuals")
+eye_glow = NodePath("Visuals/EyeGlow")
+vision_ray = NodePath("Visuals/VisionRay")
+aim_laser = NodePath("Visuals/AimLaser")
+aim_flashlight = NodePath("Visuals/EyeGlow")
+body_collider = NodePath("CollisionShape3D")
+loot_zone = NodePath("LootZone")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1286211929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_4kxuq")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1968039709]
+
+[node name="Visuals" type="Node3D" parent="." unique_id=437026599]
+
+[node name="BodyMesh" type="MeshInstance3D" parent="Visuals" unique_id=2048957799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("CapsuleMesh_fip31")
+
+[node name="EyeGlow" type="SpotLight3D" parent="Visuals" unique_id=768267179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -0.3)
+light_color = Color(1, 0, 0, 1)
+spot_range = 14.0
+spot_angle = 30.0
+
+[node name="AimLaser" type="MeshInstance3D" parent="Visuals" unique_id=1077405644]
+visible = false
+mesh = SubResource("CylinderMesh_fip31")
+
+[node name="VisionRay" type="RayCast3D" parent="Visuals" unique_id=1198075822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+collision_mask = 5
+
+[node name="LootZone" type="Area3D" parent="." unique_id=122864198]
+collision_layer = 32
+collision_mask = 0
+monitoring = false
+monitorable = false
+script = ExtResource("2_cp2cw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LootZone" unique_id=1940870969]
+shape = SubResource("SphereShape3D_4kxuq")

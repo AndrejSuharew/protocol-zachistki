@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://ca65d7tenprts"]
+
+[ext_resource type="Script" uid="uid://cox1mk0ggyuxj" path="res://src/ui/main_menu.gd" id="1_qkuje"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_uqkvv"]
+font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_qkuje"]
+font_size = 18
+font_color = Color(0.8509804, 0.14901961, 0.14901961, 1)
+
+[node name="MainMenu" type="Control" unique_id=1735421551 node_paths=PackedStringArray("start_button", "settings_button", "quit_button", "settings_panel", "volume_slider", "fullscreen_check", "close_settings_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qkuje")
+start_button = NodePath("MarginContainer/VBoxContainer/ButtonsBox/StartButton")
+settings_button = NodePath("MarginContainer/VBoxContainer/ButtonsBox/SettingsButton")
+quit_button = NodePath("MarginContainer/VBoxContainer/ButtonsBox/QuitButton")
+settings_panel = NodePath("SettingsPanel")
+volume_slider = NodePath("SettingsPanel/MarginContainer/VBoxContainer/VolumeSlider")
+fullscreen_check = NodePath("SettingsPanel/MarginContainer/VBoxContainer/FullscreenCheck")
+close_settings_button = NodePath("SettingsPanel/MarginContainer/VBoxContainer/CloseSettingsButton")
+
+[node name="Background" type="ColorRect" parent="." unique_id=307635207]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02745098, 0.03529412, 0.050980393, 1)
+
+[node name="AccentLine" type="ColorRect" parent="." unique_id=428005760]
+custom_minimum_size = Vector2(6, 0)
+layout_mode = 0
+offset_left = 13.0
+offset_top = 16.0
+offset_right = 53.0
+offset_bottom = 1068.0
+color = Color(0.8, 0.101960786, 0.101960786, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1429311883]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 80
+theme_override_constants/margin_top = 80
+theme_override_constants/margin_bottom = 80
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1385547428]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="TitleBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1033568362]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer/TitleBox" unique_id=112304512]
+layout_mode = 2
+text = "ПРОТОКОЛ ЗАЧИСТКИ"
+label_settings = SubResource("LabelSettings_uqkvv")
+
+[node name="SubtitleLabel" type="Label" parent="MarginContainer/VBoxContainer/TitleBox" unique_id=467453676]
+layout_mode = 2
+text = "СЕКРЕТНЫЙ КОМПЛЕКС // ТЕРМИНАЛ ДОСТУПА"
+label_settings = SubResource("LabelSettings_qkuje")
+
+[node name="ButtonsBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1966796320]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="StartButton" type="Button" parent="MarginContainer/VBoxContainer/ButtonsBox" unique_id=2056295840]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "НАЧАТЬ МИССИЮ"
+
+[node name="SettingsButton" type="Button" parent="MarginContainer/VBoxContainer/ButtonsBox" unique_id=1165435013]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "НАСТРОЙКИ"
+
+[node name="QuitButton" type="Button" parent="MarginContainer/VBoxContainer/ButtonsBox" unique_id=1471054905]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "ВЫХОД"
+
+[node name="SettingsPanel" type="PanelContainer" parent="." unique_id=1835920762]
+visible = false
+custom_minimum_size = Vector2(450, 300)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="SettingsPanel" unique_id=674501936]
+layout_mode = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel/MarginContainer" unique_id=608395333]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="SettingsTitle" type="Label" parent="SettingsPanel/MarginContainer/VBoxContainer" unique_id=1894227395]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "НАСТРОЙКИ ТЕРМИНАЛА"
+
+[node name="VolumeLabel" type="Label" parent="SettingsPanel/MarginContainer/VBoxContainer" unique_id=865881112]
+layout_mode = 2
+text = "Общая громкость"
+
+[node name="VolumeSlider" type="HSlider" parent="SettingsPanel/MarginContainer/VBoxContainer" unique_id=965015030]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.8
+
+[node name="FullscreenCheck" type="CheckButton" parent="SettingsPanel/MarginContainer/VBoxContainer" unique_id=1983144622]
+layout_mode = 2
+button_pressed = true
+text = "Полноэкранный режим"
+
+[node name="CloseSettingsButton" type="Button" parent="SettingsPanel/MarginContainer/VBoxContainer" unique_id=1209742116]
+layout_mode = 2
+text = "НАЗАД"

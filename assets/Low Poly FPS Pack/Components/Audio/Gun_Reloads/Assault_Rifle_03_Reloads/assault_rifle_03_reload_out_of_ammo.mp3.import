@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b57ipaop268ms"
+path="res://.godot/imported/assault_rifle_03_reload_out_of_ammo.mp3-c80ffb6ef0cddc5dc6efe4946d6117a7.mp3str"
+
+[deps]
+
+source_file="res://Assets/Low Poly FPS Pack/Components/Audio/Gun_Reloads/Assault_Rifle_03_Reloads/assault_rifle_03_reload_out_of_ammo.mp3"
+dest_files=["res://.godot/imported/assault_rifle_03_reload_out_of_ammo.mp3-c80ffb6ef0cddc5dc6efe4946d6117a7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

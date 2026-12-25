@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dtq7vdk2u0kpn"
+path="res://.godot/imported/grenade_launcher_01_reload.mp3-fa405cfba210b1a1dc34a3cd86f34254.mp3str"
+
+[deps]
+
+source_file="res://Assets/Low Poly FPS Pack/Components/Audio/Gun_Reloads/Grenade_Launcher_01_Reloads/grenade_launcher_01_reload.mp3"
+dest_files=["res://.godot/imported/grenade_launcher_01_reload.mp3-fa405cfba210b1a1dc34a3cd86f34254.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,16 @@
+# Кэш и временные файлы Godot 4 (обязательно игнорировать)
+.godot/
+
+# Скомпилированные бинарники и экспорты игры
+builds/
+export/
+*.exe
+*.pck
+*.zip
+*.unitypackage
+
+# Кэш редакторов и ОС Windows
+.vs/
+*.blend1
+Thumbs.db
+desktop.ini

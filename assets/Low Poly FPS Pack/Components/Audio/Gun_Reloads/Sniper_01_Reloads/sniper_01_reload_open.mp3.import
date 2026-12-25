@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://7jdp48vnktip"
+path="res://.godot/imported/sniper_01_reload_open.mp3-bf50bdd448a1282a9422e679073e4dcf.mp3str"
+
+[deps]
+
+source_file="res://Assets/Low Poly FPS Pack/Components/Audio/Gun_Reloads/Sniper_01_Reloads/sniper_01_reload_open.mp3"
+dest_files=["res://.godot/imported/sniper_01_reload_open.mp3-bf50bdd448a1282a9422e679073e4dcf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

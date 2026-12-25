@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://fylrj1frp6ou"
+path="res://.godot/imported/sniper_03_reload_out_of_ammo.mp3-7e4b0000fcb17b131248297d08224e9d.mp3str"
+
+[deps]
+
+source_file="res://Assets/Low Poly FPS Pack/Components/Audio/Gun_Reloads/Sniper_03_Reloads/sniper_03_reload_out_of_ammo.mp3"
+dest_files=["res://.godot/imported/sniper_03_reload_out_of_ammo.mp3-7e4b0000fcb17b131248297d08224e9d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

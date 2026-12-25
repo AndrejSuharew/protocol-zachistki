@@ -1,0 +1,139 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://ctx6p0n4m8wvg"
+path="res://.godot/imported/assault_rifle_03.fbx-1dfc0007c80243ad0cae63d529f1300b.scn"
+
+[deps]
+
+source_file="res://assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/assault_rifle_03.fbx"
+dest_files=["res://.godot/imported/assault_rifle_03.fbx-1dfc0007c80243ad0cae63d529f1300b.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=1
+meshes/generate_lods=true
+meshes/create_shadow_meshes=false
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=false
+animation/fps=30.0
+animation/trimming=true
+animation/remove_immutable_tracks=false
+animation/import_rest_as_RESET=true
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"animations": {},
+"materials": {},
+"meshes": {
+"Root Scene_assault_rifle_03": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://bskggwdgkeg37"
+},
+"Root Scene_assault_rifle_03_001": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03_001.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://blmjbg68c2etk"
+},
+"Root Scene_assault_rifle_03_002": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03_002.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://cgjtjksh13aca"
+},
+"Root Scene_assault_rifle_03_003": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03_003.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://rf2aoptgc8bl"
+},
+"Root Scene_assault_rifle_03_004": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03_004.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://4wcch60qcn3i"
+},
+"assault_rifle_03": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://bskggwdgkeg37"
+},
+"assault_rifle_03_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03_001.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://blmjbg68c2etk"
+},
+"assault_rifle_03_002": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03_002.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://cgjtjksh13aca"
+},
+"assault_rifle_03_003": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03_003.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://rf2aoptgc8bl"
+},
+"assault_rifle_03_004": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Low Poly FPS Pack/Components/Meshes/Guns/Assault_Rifle_03/extracted/assault_rifle_03.assault_rifle_03_004.mesh",
+"save_to_file/make_streamable": "",
+"save_to_file/path": "uid://4wcch60qcn3i"
+}
+},
+"nodes": {
+"PATH:AnimationPlayer": {
+"optimizer/enabled": true,
+"optimizer/max_angular_error": 0.00277777777777777,
+"optimizer/max_linear_error": 0.5
+}
+}
+}
+fbx/importer=0
+fbx/allow_geometry_helper_nodes=false
+fbx/embedded_image_handling=1
+fbx/naming_version=2

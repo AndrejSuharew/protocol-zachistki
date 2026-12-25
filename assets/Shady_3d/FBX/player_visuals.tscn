@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://c3awa1kfflfeo"]
+
+[ext_resource type="PackedScene" uid="uid://c8g48b6vcr7yv" path="res://assets/Shady_3d/FBX/Apocalyptic character.fbx" id="1_oxp7k"]
+[ext_resource type="Texture2D" uid="uid://cd2apymv0maoa" path="res://assets/Shady_3d/Textures/1024/Accessories_color_1K.png" id="2_4ta22"]
+[ext_resource type="Texture2D" uid="uid://5n033pxl28o1" path="res://assets/Shady_3d/Textures/1024/Accessories_emissive_1K.png" id="3_fknax"]
+[ext_resource type="Texture2D" uid="uid://bcmpycafkjs05" path="res://assets/Shady_3d/Textures/1024/Accessories_Metallic_1K.png" id="4_pl0u8"]
+[ext_resource type="Texture2D" uid="uid://c2mb6ue5hn7go" path="res://assets/Shady_3d/Textures/1024/Accessories_normal_1K.png" id="5_y4x6n"]
+[ext_resource type="Texture2D" uid="uid://bw1gproay1mqd" path="res://assets/Shady_3d/Textures/1024/Accessories_roughness_1K.png" id="6_ryhm7"]
+[ext_resource type="Material" uid="uid://d2jtk6nep7x3n" path="res://assets/Shady_3d/FBX/Accessories.tres" id="7_w05cd"]
+[ext_resource type="Material" uid="uid://dnuefijq3xj28" path="res://assets/Shady_3d/FBX/Clothes.tres" id="8_4af2m"]
+[ext_resource type="AnimationLibrary" uid="uid://cjlrt2bcvcvwn" path="res://assets/Shady_3d/FBX/Dying.fbx" id="9_w05cd"]
+[ext_resource type="AnimationLibrary" uid="uid://in3cqdpqo7it" path="res://assets/Shady_3d/FBX/Idle.fbx" id="10_4af2m"]
+[ext_resource type="AnimationLibrary" uid="uid://d0x8uqw10n62d" path="res://assets/Shady_3d/FBX/Pistol Aim.fbx" id="11_axws0"]
+[ext_resource type="AnimationLibrary" uid="uid://6po1c1kxr4ie" path="res://assets/Shady_3d/FBX/Running.fbx" id="12_de04w"]
+[ext_resource type="AnimationLibrary" uid="uid://b6ucjn1xoqq2i" path="res://assets/Shady_3d/FBX/Walking.fbx" id="13_wbnn4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oxp7k"]
+albedo_texture = ExtResource("2_4ta22")
+metallic = 1.0
+metallic_texture = ExtResource("4_pl0u8")
+roughness_texture = ExtResource("6_ryhm7")
+emission_enabled = true
+emission_texture = ExtResource("3_fknax")
+normal_enabled = true
+normal_texture = ExtResource("5_y4x6n")
+
+[node name="Apocalyptic character" unique_id=1193486801 instance=ExtResource("1_oxp7k")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="GeneralSkeleton" parent="." index="0" unique_id=1318924978]
+transform = Transform3D(1, 0, 0, 0, 0.9848077, -0.17364818, 0, 0.17364818, 0.9848077, 0, 0, 0)
+bones/0/scale = Vector3(71.18392, 71.183914, 71.183914)
+bones/1/scale = Vector3(71.18392, 71.183914, 71.183914)
+bones/2/scale = Vector3(71.18392, 71.183914, 71.183914)
+bones/3/scale = Vector3(71.18392, 71.183914, 71.183914)
+bones/4/scale = Vector3(1, 1, 1)
+bones/5/position = Vector3(0.034319673, 0.9104745, 1.1454467)
+bones/5/scale = Vector3(1, 1, 1)
+bones/6/position = Vector3(0, 0.14478132, 5.9462124e-09)
+bones/6/scale = Vector3(1, 1, 1)
+bones/7/position = Vector3(0, 0.12995996, 8.975043e-10)
+bones/7/scale = Vector3(1, 1, 1)
+bones/8/position = Vector3(0, 0.16443922, -1.814549e-09)
+bones/8/scale = Vector3(1, 1, 1)
+bones/9/scale = Vector3(1, 1, 1)
+bones/10/position = Vector3(0, 0.062930256, -2.0849527e-09)
+bones/10/rotation = Quaternion(-0.0030091216, 0.0069789607, 0.035825957, 0.9993292)
+bones/10/scale = Vector3(1, 1, 1)
+bones/11/position = Vector3(-3.5416057e-16, 0.04961435, -0.010068413)
+bones/11/rotation = Quaternion(0.70710677, 0, 0, 0.70710677)
+bones/11/scale = Vector3(1, 1, 1)
+bones/12/scale = Vector3(1, 1, 1)
+bones/13/position = Vector3(-9.778887e-09, 0.27287805, -2.2351742e-08)
+bones/13/scale = Vector3(1, 1, 1)
+bones/14/position = Vector3(-1.0478303e-09, 0.24077086, -1.5404439e-08)
+bones/14/scale = Vector3(1, 1, 1)
+bones/15/position = Vector3(2.5878624e-09, 0.25437036, -6.6389294e-09)
+bones/15/rotation = Quaternion(-0.025207119, 0.7659942, 0.036112122, 0.6413374)
+bones/15/scale = Vector3(1, 1, 1)
+bones/16/position = Vector3(-0.026121184, 0.112984225, 0.0021608705)
+bones/16/rotation = Quaternion(0, 0, 0, 1)
+bones/16/scale = Vector3(1, 1, 1)
+bones/17/position = Vector3(-0.020857863, 0.04983125, -0.009779998)
+bones/17/scale = Vector3(1, 1, 1)
+bones/18/position = Vector3(-8.00962e-10, 0.02965186, 1.2269573e-08)
+bones/18/scale = Vector3(1, 1, 1)
+bones/19/position = Vector3(8.9103946e-10, 0.032011475, -4.1475596e-09)
+bones/19/rotation = Quaternion(0.03435902, -5.1841823e-08, -0.004146402, 0.999401)
+bones/19/scale = Vector3(1, 1, 1)
+bones/20/position = Vector3(-0.0044113053, -0.049059402, 0.012448813)
+bones/20/scale = Vector3(1, 0.99939233, 0.99939233)
+bones/21/position = Vector3(-2.4487953e-08, 0.04916827, 1.6539154e-08)
+bones/21/scale = Vector3(0.99999994, 0.9999999, 0.9999999)
+bones/22/position = Vector3(-1.112045e-08, 0.050458793, -9.533547e-10)
+bones/22/rotation = Quaternion(0.0106340945, 0.008406221, -0.020740442, 0.999693)
+bones/22/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/23/position = Vector3(-0.00058277, 0.11425672, 0.010998748)
+bones/23/rotation = Quaternion(0, 0, 0, 1)
+bones/23/scale = Vector3(1, 1, 1)
+bones/24/position = Vector3(0.00076912646, 0.040404756, -0.0040475475)
+bones/24/scale = Vector3(1, 1, 1)
+bones/25/position = Vector3(-1.8484201e-09, 0.043178547, 5.915284e-08)
+bones/25/scale = Vector3(1, 1, 1)
+bones/26/position = Vector3(-1.0247518e-09, 0.032204326, -2.5591712e-08)
+bones/26/rotation = Quaternion(0.03435902, -5.1841823e-08, -0.004146402, 0.999401)
+bones/26/scale = Vector3(1, 1, 1)
+bones/27/scale = Vector3(1, 1, 1)
+bones/28/position = Vector3(9.778887e-09, 0.27287805, -2.2351742e-08)
+bones/28/scale = Vector3(1, 1, 1)
+bones/29/position = Vector3(1.0478303e-09, 0.24077086, -1.5404439e-08)
+bones/29/scale = Vector3(1, 1, 1)
+bones/30/position = Vector3(1.9860034e-08, 0.2774137, 1.2110586e-09)
+bones/30/rotation = Quaternion(0.022036484, -0.7397919, -0.10257288, 0.66460615)
+bones/30/scale = Vector3(1, 1, 1)
+bones/31/position = Vector3(0.02898793, 0.08971004, 0.004040727)
+bones/31/rotation = Quaternion(0, 0, 0, 1)
+bones/31/scale = Vector3(1, 1, 1)
+bones/32/position = Vector3(0.02123992, 0.04971687, -0.00953636)
+bones/32/scale = Vector3(1, 1, 1)
+bones/33/position = Vector3(-3.8146908e-10, 0.02965196, -2.1948424e-08)
+bones/33/scale = Vector3(1, 1, 1)
+bones/34/position = Vector3(-3.1192582e-09, 0.0320114, 3.2491467e-08)
+bones/34/rotation = Quaternion(0.07749786, 2.3697463e-07, 0.009444397, 0.9969479)
+bones/34/scale = Vector3(1, 1, 1)
+bones/35/position = Vector3(0.0040360186, -0.049156096, 0.012192417)
+bones/35/scale = Vector3(1, 0.99939233, 0.99939233)
+bones/36/position = Vector3(4.007756e-08, 0.049168184, 2.502508e-08)
+bones/36/scale = Vector3(0.99999994, 0.9999999, 0.9999999)
+bones/37/position = Vector3(1.952232e-08, 0.05045897, 7.166463e-09)
+bones/37/rotation = Quaternion(-0.00040699376, -0.0015910403, 0.021377305, 0.99977016)
+bones/37/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/38/position = Vector3(0.0034657163, 0.09113591, 0.01290198)
+bones/38/rotation = Quaternion(0, 0, 0, 1)
+bones/38/scale = Vector3(1, 1, 1)
+bones/39/position = Vector3(-0.00045640607, 0.040430047, -0.003838489)
+bones/39/scale = Vector3(1, 1, 1)
+bones/40/position = Vector3(-8.565948e-11, 0.043178547, 3.241665e-08)
+bones/40/scale = Vector3(1, 1, 1)
+bones/41/position = Vector3(-2.456928e-09, 0.03220426, -2.0424588e-08)
+bones/41/rotation = Quaternion(0.07749786, 2.3697463e-07, 0.009444397, 0.9969479)
+bones/41/scale = Vector3(1, 1, 1)
+bones/42/position = Vector3(0, 0, 0)
+bones/42/rotation = Quaternion(-0.15245521, -0.7933306, -0.28550416, 0.5156271)
+bones/42/scale = Vector3(100.000015, 99.99999, 100.00002)
+bones/43/scale = Vector3(1, 1, 1)
+bones/44/position = Vector3(-5.6408624e-09, 0.46317893, -4.8695235e-08)
+bones/44/scale = Vector3(1, 1, 1)
+bones/45/position = Vector3(2.4344944e-09, 0.42907915, 1.0809099e-08)
+bones/45/rotation = Quaternion(0.05085244, 0.58184826, -0.8107888, -0.038577262)
+bones/45/scale = Vector3(1, 1, 1)
+bones/46/rotation = Quaternion(-0.03114761, 0.98616916, 0.15682444, 0.043663517)
+bones/46/scale = Vector3(1, 1, 1)
+bones/47/rotation = Quaternion(0.02364928, -0.06777428, 0.78759724, 0.61199504)
+bones/47/scale = Vector3(99.99996, 100.00001, 99.99999)
+bones/48/position = Vector3(0, 0, 0)
+bones/48/rotation = Quaternion(-0.15245521, 0.7933306, 0.28550416, 0.5156271)
+bones/48/scale = Vector3(100.000015, 99.99999, 100.00002)
+bones/49/scale = Vector3(1, 1, 1)
+bones/50/position = Vector3(5.6408624e-09, 0.46317893, -4.8695235e-08)
+bones/50/scale = Vector3(1, 1, 1)
+bones/51/position = Vector3(-2.4344944e-09, 0.42907915, 1.0809099e-08)
+bones/51/rotation = Quaternion(-0.0022646477, 0.6179126, -0.7862396, 0.0024946816)
+bones/51/scale = Vector3(1, 1, 1)
+bones/52/rotation = Quaternion(0.0097529385, 0.9924182, 0.12155643, -0.015331377)
+bones/52/scale = Vector3(1, 1, 1)
+bones/53/rotation = Quaternion(0.02364928, 0.06777428, -0.78759724, 0.61199504)
+bones/53/scale = Vector3(99.99996, 100.00001, 99.99999)
+
+[node name="GAS MASK_001" parent="GeneralSkeleton" index="0" unique_id=2091824726]
+visible = false
+material_override = SubResource("StandardMaterial3D_oxp7k")
+
+[node name="HELMET" parent="GeneralSkeleton" index="1" unique_id=2059029071]
+material_override = ExtResource("7_w05cd")
+
+[node name="MAIN HOOD" parent="GeneralSkeleton" index="2" unique_id=927974352]
+material_override = ExtResource("8_4af2m")
+
+[node name="main body_001" parent="GeneralSkeleton" index="3" unique_id=396943083]
+material_override = ExtResource("8_4af2m")
+
+[node name="AnimationPlayer" parent="." index="1" unique_id=2104422662]
+libraries/Dying = ExtResource("9_w05cd")
+libraries/Idle = ExtResource("10_4af2m")
+"libraries/Pistol Aim" = ExtResource("11_axws0")
+libraries/Running = ExtResource("12_de04w")
+libraries/Walking = ExtResource("13_wbnn4")

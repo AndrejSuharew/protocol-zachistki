@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ddfro77dauq6w"
+path="res://.godot/imported/rocket_launcher_01_reload.mp3-c8ef17b291d974b953c6c9ffe2504dea.mp3str"
+
+[deps]
+
+source_file="res://Assets/Low Poly FPS Pack/Components/Audio/Gun_Reloads/Rocket_Launcher_01_Reloads/rocket_launcher_01_reload.mp3"
+dest_files=["res://.godot/imported/rocket_launcher_01_reload.mp3-c8ef17b291d974b953c6c9ffe2504dea.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

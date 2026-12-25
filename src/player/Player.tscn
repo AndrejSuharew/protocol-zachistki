@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://sgyf13wdi474"]
+
+[ext_resource type="Script" uid="uid://b2iknln2a7u3s" path="res://src/player/player.gd" id="1_tehm3"]
+[ext_resource type="Script" uid="uid://cglokpuwa61el" path="res://src/weapons/weapon_manager.gd" id="2_chb7w"]
+[ext_resource type="PackedScene" uid="uid://c3awa1kfflfeo" path="res://assets/Shady_3d/FBX/player_visuals.tscn" id="3_g641l"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4kxuq"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_laser"]
+top_radius = 0.015
+bottom_radius = 0.015
+height = 1.0
+radial_segments = 8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4kxuq"]
+radius = 1.5
+
+[node name="Player" type="CharacterBody3D" unique_id=221707054 node_paths=PackedStringArray("anim_player") groups=["player"]]
+collision_layer = 4
+collision_mask = 75
+script = ExtResource("1_tehm3")
+anim_player = NodePath("Visuals/Apocalyptic character/AnimationPlayer")
+idle_anim = &"Idle/mixamo_com"
+walk_anim = &"Walking/mixamo_com"
+run_anim = &"Running/mixamo_com"
+aim_anim = &"Pistol_Aim/mixamo_com"
+death_anim = &"Dying/mixamo_com"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=49962281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_4kxuq")
+
+[node name="Visuals" type="Node3D" parent="." unique_id=524221156]
+
+[node name="WeaponHand" type="Marker3D" parent="Visuals" unique_id=1251870762 node_paths=PackedStringArray("player", "laser_ray", "laser_beam", "action_timer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.43313897, 1.4372894, -0.6109134)
+script = ExtResource("2_chb7w")
+player = NodePath("../..")
+laser_ray = NodePath("LaserRay")
+laser_beam = NodePath("LaserBeam")
+action_timer = NodePath("../../ActionTimer")
+
+[node name="LaserRay" type="RayCast3D" parent="Visuals/WeaponHand" unique_id=1109493044]
+target_position = Vector3(0, 0, -25)
+collision_mask = 75
+
+[node name="LaserBeam" type="MeshInstance3D" parent="Visuals/WeaponHand" unique_id=1990237060]
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_laser")
+
+[node name="InteractArea" type="Area3D" parent="Visuals" unique_id=1857787211]
+collision_layer = 0
+collision_mask = 32
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Visuals/InteractArea" unique_id=560115786]
+shape = SubResource("SphereShape3D_4kxuq")
+
+[node name="Apocalyptic character" parent="Visuals" unique_id=1193486801 instance=ExtResource("3_g641l")]
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1759030763]
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=122844699]
+transform = Transform3D(1, 0, 0, 0, 0.42261824, 0.9063078, 0, -0.9063078, 0.42261824, 0, 14, 7)
+
+[node name="ActionTimer" type="Timer" parent="." unique_id=382853450]
+one_shot = true

@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bwyym4xqis16g"]
+
+[ext_resource type="Script" uid="uid://c0jperb3oumxe" path="res://src/ui/intro_chat.gd" id="1_85oox"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_2h02x"]
+font_color = Color(0.4506483, 0.4506483, 0.45064825, 1)
+
+[node name="IntroChat" type="CanvasLayer" unique_id=1231347698 node_paths=PackedStringArray("messages_list", "scroll_container", "prompt_label")]
+script = ExtResource("1_85oox")
+messages_list = NodePath("CenterContainer/ChatBox/MarginContainer/VBoxContainer/ScrollContainer/MessagesList")
+scroll_container = NodePath("CenterContainer/ChatBox/MarginContainer/VBoxContainer/ScrollContainer")
+prompt_label = NodePath("CenterContainer/ChatBox/MarginContainer/VBoxContainer/PromptLabel")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1768446739]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03137255, 0.039215688, 0.05490196, 0.9607843)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=672370442]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ChatBox" type="PanelContainer" parent="CenterContainer" unique_id=893131929]
+custom_minimum_size = Vector2(800, 500)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/ChatBox" unique_id=907557024]
+layout_mode = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/ChatBox/MarginContainer" unique_id=1846211628]
+layout_mode = 2
+
+[node name="HeaderLabel" type="Label" parent="CenterContainer/ChatBox/MarginContainer/VBoxContainer" unique_id=703362417]
+layout_mode = 2
+text = "ЗАЩИЩЕННЫЙ КАНАЛ СВЯЗИ // КОМПЛЕКС КОММУНИКАЦИИ"
+label_settings = SubResource("LabelSettings_2h02x")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/ChatBox/MarginContainer/VBoxContainer" unique_id=189342758]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MessagesList" type="VBoxContainer" parent="CenterContainer/ChatBox/MarginContainer/VBoxContainer/ScrollContainer" unique_id=2099785985]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="PromptLabel" type="Label" parent="CenterContainer/ChatBox/MarginContainer/VBoxContainer" unique_id=511220309]
+layout_mode = 2
+text = "[Нажмите ЛКМ или Пробел, чтобы продолжить]"
+horizontal_alignment = 2

@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://8t07lwi266sb"]
+
+[ext_resource type="PackedScene" uid="uid://sgyf13wdi474" path="res://src/player/Player.tscn" id="1_d8d0c"]
+[ext_resource type="PackedScene" uid="uid://du083585qxi20" path="res://src/ui/HUD.tscn" id="2_n07ax"]
+[ext_resource type="PackedScene" uid="uid://cr5ntofh040f" path="res://src/enemies/guard_enemy.tscn" id="3_dtq7b"]
+[ext_resource type="Texture2D" uid="uid://477d34gqcijs" path="res://assets/textures/concrete.jpg" id="3_pi31p"]
+[ext_resource type="PackedScene" uid="uid://bp41y2ec36bem" path="res://src/interactables/Door.tscn" id="4_lgm6n"]
+[ext_resource type="PackedScene" uid="uid://w5cxox54fa78" path="res://src/interactables/pickup_item.tscn" id="5_pi31p"]
+
+[sub_resource type="Environment" id="Environment_4kxuq"]
+background_mode = 1
+background_color = Color(0.039215688, 0.047058824, 0.0627451, 1)
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.12
+volumetric_fog_albedo = Color(0.6039216, 0.6901961, 0.76862746, 1)
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_4kxuq"]
+vertices = PackedVector3Array(-14.5, 0.5, -14.5, -14.5, 0.5, 14.5, 14.5, 0.5, 14.5, 14.5, 0.5, -14.5)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ntqxs"]
+albedo_texture = ExtResource("3_pi31p")
+
+[node name="TestSandbox" type="Node3D" unique_id=2102345694]
+
+[node name="Wall" type="CSGBox3D" parent="." unique_id=1521890563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -6)
+use_collision = true
+size = Vector3(10, 3, 1)
+
+[node name="Obstacle" type="CSGBox3D" parent="." unique_id=1912919957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.6, -2)
+use_collision = true
+collision_layer = 2
+size = Vector3(2, 1.2, 2)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=915501382]
+environment = SubResource("Environment_4kxuq")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1383462333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.109398, 0)
+light_color = Color(1, 0, 0, 1)
+omni_range = 10.0
+
+[node name="Player" parent="." unique_id=221707054 instance=ExtResource("1_d8d0c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7006159, 9.536743e-07, 4.050617)
+
+[node name="Hud" parent="." unique_id=1442747526 node_paths=PackedStringArray("player") instance=ExtResource("2_n07ax")]
+player = NodePath("../Player")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1639869740]
+navigation_mesh = SubResource("NavigationMesh_4kxuq")
+
+[node name="Floor" type="CSGBox3D" parent="NavigationRegion3D" unique_id=1851337698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+use_collision = true
+size = Vector3(30, 0.5, 30)
+material = SubResource("StandardMaterial3D_ntqxs")
+
+[node name="GuardEnemy" parent="." unique_id=423731372 instance=ExtResource("3_dtq7b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9250386, 0.33986568, -4.1228905)
+
+[node name="Door" parent="." unique_id=1778590040 instance=ExtResource("4_lgm6n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.10225296, 0)
+
+[node name="PickupItem" parent="." unique_id=759915362 instance=ExtResource("5_pi31p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.5925074)

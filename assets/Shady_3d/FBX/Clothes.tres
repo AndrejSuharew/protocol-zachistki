@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dnuefijq3xj28"]
+
+[ext_resource type="Texture2D" uid="uid://dayse1g0ehyh8" path="res://assets/Shady_3d/Textures/1024/Clothes_color_1K.png" id="1_0stc8"]
+[ext_resource type="Texture2D" uid="uid://dg7rnpwsyilgp" path="res://assets/Shady_3d/Textures/1024/Clothes_metallic_1K.png" id="2_cf3v4"]
+[ext_resource type="Texture2D" uid="uid://cfbvl6e3vq3mu" path="res://assets/Shady_3d/Textures/1024/Clothes_normal_1K.png" id="3_jx00q"]
+[ext_resource type="Texture2D" uid="uid://c6lp3nsuubo8c" path="res://assets/Shady_3d/Textures/1024/Clothes_roughness_1K.png" id="4_a27ck"]
+
+[resource]
+albedo_texture = ExtResource("1_0stc8")
+metallic = 1.0
+metallic_texture = ExtResource("2_cf3v4")
+roughness_texture = ExtResource("4_a27ck")
+normal_enabled = true
+normal_texture = ExtResource("3_jx00q")

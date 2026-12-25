@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bp41y2ec36bem"]
+
+[ext_resource type="Script" uid="uid://sulqa7eacucr" path="res://src/interactables/door.gd" id="1_nuha5"]
+[ext_resource type="Script" uid="uid://b6agkhhf2fpdv" path="res://src/interactables/door_body.gd" id="2_2c2kb"]
+[ext_resource type="Script" uid="uid://bdlmio31m0ite" path="res://src/interactables/interaction_zone.gd" id="2_2juol"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_4kxuq"]
+size = Vector3(1.5, 2.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4kxuq"]
+size = Vector3(1.5, 2.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mti6b"]
+size = Vector3(2, 2, 2)
+
+[node name="Door" type="Node3D" unique_id=1778590040 node_paths=PackedStringArray("hinge", "door_body", "interact_zone")]
+script = ExtResource("1_nuha5")
+hinge = NodePath("Hinge")
+door_body = NodePath("Hinge/DoorBody")
+interact_zone = NodePath("InteractionZone")
+
+[node name="Hinge" type="Node3D" parent="." unique_id=1026064240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 0, 0)
+
+[node name="DoorBody" type="StaticBody3D" parent="Hinge" unique_id=1592231353]
+script = ExtResource("2_2c2kb")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Hinge/DoorBody" unique_id=1808789640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 1.1, 0)
+mesh = SubResource("BoxMesh_4kxuq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hinge/DoorBody" unique_id=1444345213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 1.1, 0)
+shape = SubResource("BoxShape3D_4kxuq")
+
+[node name="InteractionZone" type="Area3D" parent="." unique_id=1573452197]
+collision_layer = 32
+collision_mask = 12
+script = ExtResource("2_2juol")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionZone" unique_id=1367424273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_mti6b")

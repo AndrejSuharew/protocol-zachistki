@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dwexbf0vnjdml"]
+
+[ext_resource type="Script" uid="uid://c8ek4toy0awoc" path="res://src/enemies/psycho_enemy.gd" id="1_pjm36"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_aeo2y"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pjm36"]
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_aeo2y"]
+material = SubResource("StandardMaterial3D_pjm36")
+radius = 0.4
+height = 1.8
+
+[node name="PsychoEnemy" type="CharacterBody3D" unique_id=147739623 node_paths=PackedStringArray("nav_agent", "visuals", "eye_glow", "vision_ray") groups=["enemies"]]
+collision_layer = 8
+collision_mask = 15
+script = ExtResource("1_pjm36")
+nav_agent = NodePath("NavigationAgent3D")
+visuals = NodePath("Visuals")
+eye_glow = NodePath("Visuals/SpotLight3D")
+vision_ray = NodePath("VisionRay")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1291750136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_aeo2y")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1945144711]
+
+[node name="Visuals" type="Node3D" parent="." unique_id=675897699]
+
+[node name="BodyMesh" type="MeshInstance3D" parent="Visuals" unique_id=1321773691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("CapsuleMesh_aeo2y")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Visuals" unique_id=2004220508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -0.3)
+light_color = Color(1, 0, 0, 1)
+light_energy = 4.0
+spot_range = 7.0
+spot_angle = 35.0
+
+[node name="VisionRay" type="RayCast3D" parent="." unique_id=1460123872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+
+[node name="AttackTimer" type="Timer" parent="." unique_id=72305610]
+one_shot = true

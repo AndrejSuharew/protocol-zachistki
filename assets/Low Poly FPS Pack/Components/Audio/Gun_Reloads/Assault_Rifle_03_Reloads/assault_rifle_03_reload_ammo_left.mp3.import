@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ub67s0oklyq3"
+path="res://.godot/imported/assault_rifle_03_reload_ammo_left.mp3-e40274e2dabc845b80a99ed9a6add1fa.mp3str"
+
+[deps]
+
+source_file="res://Assets/Low Poly FPS Pack/Components/Audio/Gun_Reloads/Assault_Rifle_03_Reloads/assault_rifle_03_reload_ammo_left.mp3"
+dest_files=["res://.godot/imported/assault_rifle_03_reload_ammo_left.mp3-e40274e2dabc845b80a99ed9a6add1fa.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d2jtk6nep7x3n"]
+
+[ext_resource type="Texture2D" uid="uid://cd2apymv0maoa" path="res://assets/Shady_3d/Textures/1024/Accessories_color_1K.png" id="1_ojuj7"]
+[ext_resource type="Texture2D" uid="uid://5n033pxl28o1" path="res://assets/Shady_3d/Textures/1024/Accessories_emissive_1K.png" id="2_pqkjq"]
+[ext_resource type="Texture2D" uid="uid://bcmpycafkjs05" path="res://assets/Shady_3d/Textures/1024/Accessories_Metallic_1K.png" id="3_yogbe"]
+[ext_resource type="Texture2D" uid="uid://c2mb6ue5hn7go" path="res://assets/Shady_3d/Textures/1024/Accessories_normal_1K.png" id="4_4tc57"]
+[ext_resource type="Texture2D" uid="uid://bw1gproay1mqd" path="res://assets/Shady_3d/Textures/1024/Accessories_roughness_1K.png" id="5_g5xku"]
+
+[resource]
+albedo_texture = ExtResource("1_ojuj7")
+metallic = 1.0
+metallic_texture = ExtResource("3_yogbe")
+roughness_texture = ExtResource("5_g5xku")
+emission_enabled = true
+emission_texture = ExtResource("2_pqkjq")
+normal_enabled = true
+normal_texture = ExtResource("4_4tc57")

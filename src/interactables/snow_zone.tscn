@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cuy1m1esmr0ju"]
+
+[ext_resource type="Script" uid="uid://dvgo8lesnsc1i" path="res://src/interactables/snow_zone.gd" id="1_3w77t"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4kxuq"]
+
+[node name="SnowZone" type="Area3D" unique_id=1952387355]
+collision_layer = 64
+collision_mask = 4
+script = ExtResource("1_3w77t")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1593573992]
+shape = SubResource("BoxShape3D_4kxuq")

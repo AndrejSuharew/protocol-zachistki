@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dbp8xapy1dkbm"
+path="res://.godot/imported/shotgun_01_reload_open.mp3-ebcfd1c34b478c4dced42860b37b2bf2.mp3str"
+
+[deps]
+
+source_file="res://Assets/Low Poly FPS Pack/Components/Audio/Gun_Reloads/Shotgun_01_Reloads/shotgun_01_reload_open.mp3"
+dest_files=["res://.godot/imported/shotgun_01_reload_open.mp3-ebcfd1c34b478c4dced42860b37b2bf2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

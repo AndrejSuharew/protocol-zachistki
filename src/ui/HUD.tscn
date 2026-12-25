@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://du083585qxi20"]
+
+[ext_resource type="Script" uid="uid://cr0n2kcu57puk" path="res://src/ui/hud.gd" id="1_hu4tt"]
+
+[node name="Hud" type="CanvasLayer" unique_id=1442747526 node_paths=PackedStringArray("health_label", "objective_panel", "objective_label")]
+script = ExtResource("1_hu4tt")
+health_label = NodePath("MarginContainer/HealthPanel/HealthLabel")
+objective_panel = NodePath("MarginContainer/ObjectivePanel")
+objective_label = NodePath("MarginContainer/ObjectivePanel/ObjectiveLabel")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=110364001]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="HealthPanel" type="PanelContainer" parent="MarginContainer" unique_id=1618194057]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="HealthLabel" type="Label" parent="MarginContainer/HealthPanel" unique_id=627842386]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "FINE"
+
+[node name="ObjectivePanel" type="PanelContainer" parent="MarginContainer" unique_id=1226514630]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+
+[node name="ObjectiveLabel" type="Label" parent="MarginContainer/ObjectivePanel" unique_id=65363126]
+layout_mode = 2
+text = "Цель: Окончить карантин и добраться до антенны связи."
